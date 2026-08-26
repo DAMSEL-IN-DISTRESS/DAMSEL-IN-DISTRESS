@@ -1,16 +1,13 @@
-## Hi there 👋
+**<p align="center">**
+ <br/>
+<ins>**steph, damsel, ash, frank**</ins> <br/> 18 <br/> masc terms only <br/> 
+**<p align="center">** 
+**______________________**
+  **<p align="center">** 
+![steph](https://files.catbox.moe/v1xehw.jpeg)
 
-<!--
-**DAMSEL-IN-DISTRESS/DAMSEL-IN-DISTRESS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**<p align="center">** **______________________** <br/>
+**<p align="center">** <br/>
+ [atabook](https://viscarte.atabook.org/) [strawpage](https://doyouseethewords.straw.page/) [pronouns.cc](https://pronouns.cc/@viscarte) <br/>
+**<p align="center">** 
+ <sup>also : struck-down & frankly-iero </sup>
