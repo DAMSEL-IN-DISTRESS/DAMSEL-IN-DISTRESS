@@ -1,6 +1,6 @@
 **<p align="center">**
  <br/>
-<ins>** minish, steph, ash, frank**</ins> <br/> 18 <br/> masc terms only <br/> 
+<ins>**minish, steph, ash, frank**</ins> <br/> 18 <br/> masc terms only <br/> 
 **<p align="center">** 
 **______________________**
   **<p align="center">** 
