@@ -4,7 +4,7 @@
 **<p align="center">** 
 **______________________**
   **<p align="center">** 
-![minish](https://files.catbox.moe/mhsjt4.jpeg=250x250)
+<img src="https://files.catbox.moe/mhsjt4.jpeg" width="500">
 
 **<p align="center">** **______________________** <br/>
 **<p align="center">** <br/>
